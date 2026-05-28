@@ -6,11 +6,11 @@ project(The_Polynomial_Calculator)
 
 include(cmake/function.cmake)
 
-add_subdirectory(main)
 add_subdirectory(lib_dijkstra)
 add_subdirectory(lib_graph)
 add_subdirectory(lib_heap)
 add_subdirectory(lib_interface)
+add_subdirectory(main)
 
 option(BTEST "build test?" ON)
 

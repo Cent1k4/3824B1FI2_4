@@ -15,7 +15,7 @@ private:
     void createGraphManually();
     void createGraphRandom();
     void chooseHeap();
-    void runDijkstra();
+    void runDijkstra1();
     void showResults();
     void printGraph() const;
     void printPath(int target) const;

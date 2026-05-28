@@ -14,14 +14,11 @@ struct DijkstraResult {
 };
 
 
-DijkstraResult runDijkstra(const Graph& graph, int start,
-    std::unique_ptr<PriorityQueue> queue);
-
+DijkstraResult runDijkstra(const Graph& graph, int start,std::unique_ptr<PriorityQueue> queue);
 
 std::vector<int> getPath(const DijkstraResult& result, int target);
 
 double getDistance(const DijkstraResult& result, int target);
-
 
 bool isReachable(const DijkstraResult& result, int target);
 
